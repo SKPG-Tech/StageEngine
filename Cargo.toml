@@ -1,0 +1,11 @@
+[package]
+name = "stage_engine"
+version = "0.0.0"
+edition = "2024"
+
+[dependencies]
+iced = { version = "0.14", features = ["canvas", "tokio"] }
+lucide-icons = { version = "0.575", features = ["iced"] }
+rodio = "0.21.0"
+rfd = "0.17.2"
+serde = { version = "1.0", features = ["derive"] }
